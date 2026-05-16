@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kannada -->
+    <string name="app_name">ಅಕ್ಷರ-ದೀಪ ಟ್ಯೂಟರ್</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಣಿ</string>
+    <string name="email">ಇಮೇಲ್</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="confirm_password">ಪಾಸ್ವರ್ಡ್ ದೃಢೀಕರಿಸಿ</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="phone_number">ದೂರವಾಣಿ ಸಂಖ್ಯೆ</string>
+    <string name="grade">ದರ್ಜೆ / ತರಗತಿ</string>
+    <string name="forgot_password">ಪಾಸ್ವರ್ಡ್ ಮರೆತಿರಾ?</string>
+    <string name="dont_have_account">ಖಾತೆ ಇಲ್ಲವೇ? ನೋಂದಣಿ ಮಾಡಿ</string>
+    <string name="already_have_account">ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ? ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="welcome_back">ಮತ್ತೆ ಸ್ವಾಗತ!</string>
+    <string name="create_account">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="subjects">ವಿಷಯಗಳು</string>
+    <string name="progress">ಪ್ರಗತಿ</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="ai_tutor">AI ಟ್ಯೂಟರ್</string>
+    <string name="quiz">ಪ್ರಶ್ನೋತ್ತರ</string>
+    <string name="logout">ಲಾಗ್‌ಔಟ್</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</string>
+    <string name="error_fill_all">ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ</string>
+    <string name="error_invalid_email">ಅಮಾನ್ಯ ಇಮೇಲ್ ವಿಳಾಸ</string>
+    <string name="error_password_short">ಪಾಸ್ವರ್ಡ್ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಿರಬೇಕು</string>
+    <string name="error_passwords_no_match">ಪಾಸ್ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
+    <string name="ask_ai">AI ಟ್ಯೂಟರ್‌ಗೆ ಕೇಳಿ...</string>
+    <string name="typing">ಟೈಪ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+    <string name="good_morning">ಶುಭೋದಯ</string>
+    <string name="good_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ</string>
+    <string name="good_evening">ಶುಭ ಸಂಜೆ</string>
+    <string name="continue_learning">ಕಲಿಕೆಯನ್ನು ಮುಂದುವರಿಸಿ</string>
+    <string name="your_progress">ನಿಮ್ಮ ಪ್ರಗತಿ</string>
+    <string name="retake">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="chapter">ಅಧ್ಯಾಯ</string>
+    <string name="chapters">ಅಧ್ಯಾಯಗಳು</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="quizes">ಪ್ರಶ್ನೋತ್ತರಗಳು</string>
+    <string name="my_subject">📚 ನನ್ನ ವಿಷಯಗಳು</string>
+    <string name="overall_progress">ಒಟ್ಟಾರೆ ಪ್ರಗತಿ</string>
+    <string name="track">ನಿಮ್ಮ ಕಲಿಕೆಯ ಪ್ರಯಾಣವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ</string>
+    <string name="quiz_per">ಪ್ರಶ್ನೋತ್ತರ ಕಾರ್ಯಕ್ಷಮತೆ</string>
+    <string name="mark_as_complete">✅ ಪೂರ್ಣಗೊಂಡಂತೆ ಗುರುತಿಸಿ</string>
+    <string name="ask_ai_abt_this_chapter">🤖 ಈ ಅಧ್ಯಾಯದ ಬಗ್ಗೆ AI ಅನ್ನು ಕೇಳಿ</string>
+    <string name="sub_vise">ವಿಷಯವಾರು ಪ್ರಗತಿ</string>
+    <string name="ai_rec">💡 AI ಶಿಫಾರಸು</string>
+    <string name="avg_score">ಸರಾಸರಿ ಅಂಕ</string>
+    <string name="all_sub">📚 ಎಲ್ಲಾ ವಿಷಯಗಳು</string>
+    <string name="edit_profile">ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ</string>
+    <string name="class_10">Class 10</string>
+</resources>

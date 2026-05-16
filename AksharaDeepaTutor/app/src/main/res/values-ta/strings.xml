@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tamil -->
+    <string name="app_name">அக்ஷர-தீபா டியூட்டர்</string>
+    <string name="login">உள்நுழை</string>
+    <string name="register">பதிவு செய்</string>
+    <string name="email">மின்னஞ்சல்</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="confirm_password">கடவுச்சொல்லை உறுதிப்படுத்து</string>
+    <string name="full_name">முழு பெயர்</string>
+    <string name="phone_number">தொலைபேசி எண்</string>
+    <string name="grade">தரம் / வகுப்பு</string>
+    <string name="forgot_password">கடவுச்சொல்லை மறந்துவிட்டீர்களா?</string>
+    <string name="dont_have_account">கணக்கு இல்லையா? பதிவு செய்</string>
+    <string name="already_have_account">ஏற்கனவே கணக்கு உள்ளதா? உள்நுழை</string>
+    <string name="welcome_back">மீண்டும் வரவேற்கிறோம்!</string>
+    <string name="create_account">கணக்கு உருவாக்கு</string>
+    <string name="home">முகப்பு</string>
+    <string name="subjects">பாடங்கள்</string>
+    <string name="progress">முன்னேற்றம்</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="ai_tutor">AI ஆசிரியர்</string>
+    <string name="quiz">வினாடி வினா</string>
+    <string name="logout">வெளியேறு</string>
+    <string name="loading">ஏற்றுகிறது...</string>
+    <string name="error_fill_all">அனைத்து புலங்களையும் நிரப்பவும்</string>
+    <string name="error_invalid_email">தவறான மின்னஞ்சல் முகவரி</string>
+    <string name="error_password_short">கடவுச்சொல் குறைந்தது 6 எழுத்துகள் இருக்க வேண்டும்</string>
+    <string name="error_passwords_no_match">கடவுச்சொற்கள் பொருந்தவில்லை</string>
+    <string name="ask_ai">AI ஆசிரியரிடம் கேளுங்கள்...</string>
+    <string name="typing">தட்டச்சு செய்கிறது...</string>
+    <string name="good_morning">காலை வணக்கம்</string>
+    <string name="good_afternoon">மதிய வணக்கம்</string>
+    <string name="good_evening">மாலை வணக்கம்</string>
+    <string name="continue_learning">கற்றலை தொடருங்கள்</string>
+    <string name="your_progress">உங்கள் முன்னேற்றம்</string>
+    <string name="retake">மீண்டும் முயற்சி செய்</string>
+    <string name="chapter">அத்தியாயம்</string>
+    <string name="chapters">அத்தியாயங்கள்</string>
+    <string name="language">மொழி</string>
+    <string name="quizes">வினாடி வினாக்கள்</string>
+    <string name="my_subject">📚 எனது பாடங்கள்</string>
+    <string name="overall_progress">மொத்த முன்னேற்றம்</string>
+    <string name="track">உங்கள் கற்றல் பயணத்தை கண்காணிக்கவும்</string>
+    <string name="quiz_per">வினாடி வினா செயல்திறன்</string>
+    <string name="mark_as_complete">✅ முடிந்ததாக குறிக்கவும்</string>
+    <string name="ask_ai_abt_this_chapter">🤖 இந்த அத்தியாயத்தைப் பற்றி AI-யிடம் கேளுங்கள்</string>
+    <string name="sub_vise">பாட வாரியான முன்னேற்றம்</string>
+    <string name="ai_rec">💡 AI பரிந்துரை</string>
+    <string name="avg_score">சராசரி மதிப்பெண்</string>
+    <string name="all_sub">📚 அனைத்து பாடங்களும்</string>
+    <string name="edit_profile">சுயவிவரத்தை திருத்து</string>
+    <string name="class_10">Class 10</string>
+</resources>

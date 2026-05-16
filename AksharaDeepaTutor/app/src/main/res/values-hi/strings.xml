@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hindi -->
+    <string name="app_name">अक्षरा-दीपा ट्यूटर</string>
+    <string name="login">लॉगिन</string>
+    <string name="register">पंजीकरण</string>
+    <string name="email">ईमेल</string>
+    <string name="password">पासवर्ड</string>
+    <string name="confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="grade">कक्षा / ग्रेड</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="dont_have_account">क्या आपका खाता नहीं है? पंजीकरण करें</string>
+    <string name="already_have_account">क्या आपके पास पहले से खाता है? लॉगिन करें</string>
+    <string name="welcome_back">वापसी पर स्वागत है!</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="home">होम</string>
+    <string name="subjects">विषय</string>
+    <string name="progress">प्रगति</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="ai_tutor">AI ट्यूटर</string>
+    <string name="quiz">क्विज़</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="loading">लोड हो रहा है...</string>
+    <string name="error_fill_all">कृपया सभी फ़ील्ड भरें</string>
+    <string name="error_invalid_email">अमान्य ईमेल पता</string>
+    <string name="error_password_short">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+    <string name="error_passwords_no_match">पासवर्ड मेल नहीं खाते</string>
+    <string name="ask_ai">AI ट्यूटर से पूछें...</string>
+    <string name="typing">टाइप किया जा रहा है...</string>
+    <string name="good_morning">सुप्रभात</string>
+    <string name="good_afternoon">नमस्कार</string>
+    <string name="good_evening">शुभ संध्या</string>
+    <string name="continue_learning">सीखना जारी रखें</string>
+    <string name="your_progress">आपकी प्रगति</string>
+    <string name="retake">फिर से प्रयास करें</string>
+    <string name="chapter">अध्याय</string>
+    <string name="chapters">अध्याय</string>
+    <string name="language">भाषा</string>
+    <string name="quizes">क्विज़</string>
+    <string name="my_subject">📚 मेरे विषय</string>
+    <string name="overall_progress">कुल प्रगति</string>
+    <string name="track">अपनी सीखने की यात्रा को ट्रैक करें</string>
+    <string name="quiz_per">क्विज़ प्रदर्शन</string>
+    <string name="mark_as_complete">✅ पूर्ण के रूप में चिह्नित करें</string>
+    <string name="ask_ai_abt_this_chapter">🤖 इस अध्याय के बारे में AI से पूछें</string>
+    <string name="sub_vise">विषयवार प्रगति</string>
+    <string name="ai_rec">💡 AI सिफारिश</string>
+    <string name="avg_score">औसत स्कोर</string>
+    <string name="all_sub">📚 सभी विषय</string>
+    <string name="edit_profile">प्रोफ़ाइल संपादित करें</string>
+    <string name="class_10">Class 10</string>
+</resources>

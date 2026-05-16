@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "688913048238",
+    "firebase_url": "https://aksharadeepatutor-bf9df-default-rtdb.firebaseio.com",
+    "project_id": "aksharadeepatutor-bf9df",
+    "storage_bucket": "aksharadeepatutor-bf9df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688913048238:android:e9308727ce90b54f50c33f",
+        "android_client_info": {
+          "package_name": "com.example.aksharadeepa.tutor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "688913048238-2tgksu77a2j06mbdfji6ai432jl5mcc4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aksharadeepa.tutor",
+            "certificate_hash": "7ad8bcddb6fa69c6c25b7b3a594ab8a36112b4fb"
+          }
+        },
+        {
+          "client_id": "688913048238-9crr95as9861mh1b4aq5r3htrlgertu4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4PaOGAG65TP3NJlGGugboFqwOl5hakLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "688913048238-9crr95as9861mh1b4aq5r3htrlgertu4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

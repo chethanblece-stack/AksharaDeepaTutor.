@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment android:id="@+id/nav_home"
+        android:name="com.example.aksharadeepa.tutor.fragments.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home"
+        xmlns:tools="http://schemas.android.com/tools"/>
+
+    <fragment android:id="@+id/nav_subjects"
+        android:name="com.example.aksharadeepa.tutor.fragments.SubjectsFragment"
+        android:label="Subjects"
+        tools:layout="@layout/fragment_subjects"
+        xmlns:tools="http://schemas.android.com/tools"/>
+
+    <fragment android:id="@+id/nav_progress"
+        android:name="com.example.aksharadeepa.tutor.fragments.ProgressFragment"
+        android:label="Progress"
+        tools:layout="@layout/fragment_progress"
+        xmlns:tools="http://schemas.android.com/tools"/>
+
+    <fragment android:id="@+id/nav_profile"
+        android:name="com.example.aksharadeepa.tutor.fragments.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile"
+        xmlns:tools="http://schemas.android.com/tools"/>
+</navigation>
