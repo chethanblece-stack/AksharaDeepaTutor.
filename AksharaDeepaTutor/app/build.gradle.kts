@@ -18,7 +18,7 @@ android {
         testInstrumentationRunner =
             "androidx.test.runner.AndroidJUnitRunner"
         
-        buildConfigField("String", "GEMINI_API_KEY", "\"AIzaSyBHHiDcN2x9XsmabAkFp9O4i_kWlUohH8w\"")
+        buildConfigField("String", "GEMINI_API_KEY", "your API key")
     }
 
     buildTypes {
