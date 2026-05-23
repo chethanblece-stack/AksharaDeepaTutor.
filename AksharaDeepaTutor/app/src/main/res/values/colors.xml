@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="accent">#FF6F00</color>
+    <color name="accent_light">#FFB300</color>
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="success">#4CAF50</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="shimmer_base">#E8ECF0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+
+    <!-- Subject Card Colors -->
+    <color name="math_color">#E53935</color>
+    <color name="science_color">#43A047</color>
+    <color name="english_color">#1E88E5</color>
+    <color name="social_color">#FB8C00</color>
+    <color name="tamil_color">#8E24AA</color>
+</resources>
